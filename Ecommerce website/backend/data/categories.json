@@ -1,0 +1,72 @@
+{
+  "compact": {
+    "id": "compact",
+    "name": "Compact",
+    "description": "Pocket-sized and ultra-portable rain protection."
+  },
+  "automatic": {
+    "id": "automatic",
+    "name": "Automatic",
+    "description": "Single-button auto-open and auto-close designs."
+  },
+  "luxury": {
+    "id": "luxury",
+    "name": "Luxury",
+    "description": "Exquisite wooden handles, premium canopies, and Italian style."
+  },
+  "windproof": {
+    "id": "windproof",
+    "name": "Windproof",
+    "description": "Double canopy construction tested to withstand 60+ mph winds."
+  },
+  "golf": {
+    "id": "golf",
+    "name": "Golf",
+    "description": "Oversized canopies for coverage on the course."
+  },
+  "travel": {
+    "id": "travel",
+    "name": "Travel",
+    "description": "Lightweight, quick-dry, and easy to pack."
+  },
+  "kids": {
+    "id": "kids",
+    "name": "Kids",
+    "description": "Fun, safe, lightweight, and colorful designs."
+  },
+  "transparent": {
+    "id": "transparent",
+    "name": "Transparent",
+    "description": "Clear dome designs for high visibility and style."
+  },
+  "designer": {
+    "id": "designer",
+    "name": "Designer",
+    "description": "Fashion-forward prints, limited collections, and artistic frames."
+  },
+  "folding": {
+    "id": "folding",
+    "name": "Folding",
+    "description": "Traditional multi-fold umbrellas."
+  },
+  "beach": {
+    "id": "beach",
+    "name": "Beach",
+    "description": "UV-blocking, wind-vented large beach umbrellas."
+  },
+  "patio": {
+    "id": "patio",
+    "name": "Patio",
+    "description": "Durable, tiltable umbrellas for outdoor dining and gardens."
+  },
+  "raincoats": {
+    "id": "raincoats",
+    "name": "Raincoats",
+    "description": "Premium waterproof coats and ponchos."
+  },
+  "accessories": {
+    "id": "accessories",
+    "name": "Waterproof Accessories",
+    "description": "Dry bags, waterproof sleeves, and care kits."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "RAINY20": {
+    "id": "RAINY20",
+    "code": "RAINY20",
+    "discountType": "percentage",
+    "discountValue": 20,
+    "expiryDate": "2026-12-31T23:59:59.000Z",
+    "usageLimit": 1000,
+    "usageCount": 0
+  },
+  "BIGDRIP15": {
+    "id": "BIGDRIP15",
+    "code": "BIGDRIP15",
+    "discountType": "flat",
+    "discountValue": 15,
+    "expiryDate": "2026-10-31T23:59:59.000Z",
+    "usageLimit": 200,
+    "usageCount": 0
+  },
+  "FREESHIP": {
+    "id": "FREESHIP",
+    "code": "FREESHIP",
+    "discountType": "flat",
+    "discountValue": 5,
+    "expiryDate": "2026-12-31T23:59:59.000Z",
+    "usageLimit": 500,
+    "usageCount": 0
+  }
+}

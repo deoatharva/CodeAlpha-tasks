@@ -1,0 +1,47 @@
+version: '3.8'
+
+services:
+  mongodb:
+    image: mongo:latest
+    container_name: social_media_mongodb
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+    networks:
+      - social-network
+
+  backend:
+    build: ./backend
+    container_name: social_media_backend
+    ports:
+      - "5000:5000"
+    environment:
+      - PORT=5000
+      - MONGO_URI=mongodb://mongodb:27017/social_media_db
+      - JWT_SECRET=super_secret_jwt_access_key_12345!
+      - JWT_REFRESH_SECRET=super_secret_jwt_refresh_key_54321!
+      - FRONTEND_URL=http://localhost
+    depends_on:
+      - mongodb
+    volumes:
+      - ./backend/uploads:/app/uploads
+    networks:
+      - social-network
+
+  frontend:
+    build: ./frontend
+    container_name: social_media_frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    networks:
+      - social-network
+
+volumes:
+  mongo-data:
+
+networks:
+  social-network:
+    driver: bridge

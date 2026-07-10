@@ -1,0 +1,254 @@
+{
+  "stormguard-navy": {
+    "id": "stormguard-navy",
+    "name": "StormGuard Windproof Classic",
+    "slug": "stormguard-windproof-classic",
+    "category": "windproof",
+    "brand": "VortexRain",
+    "color": "Deep Navy",
+    "size": "Standard",
+    "material": "Premium Teflon Canopy, Carbon Fiber Ribs",
+    "windproofRating": 9,
+    "waterproofRating": 10,
+    "description": "The StormGuard Classic is built to survive heavy storms. Armed with a reinforced double-canopy venting system, it lets wind pass through while keeping rain completely out.",
+    "specifications": {
+      "weight": "450g",
+      "openDiameter": "110cm",
+      "closedLength": "34cm",
+      "shaft": "Heavy-duty steel"
+    },
+    "warranty": "Lifetime Warranty",
+    "price": 65,
+    "salePrice": 49.99,
+    "stock": 147,
+    "images": [
+      "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1498842812179-c81beecf902c?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.8,
+    "reviews": [
+      "rev_1",
+      "rev_2"
+    ],
+    "featured": true,
+    "bestseller": true,
+    "createdAt": "2026-06-28T14:09:54.222Z"
+  },
+  "sir-regent-chestnut": {
+    "id": "sir-regent-chestnut",
+    "name": "Sir Regent Handcrafted Chestnut Umbrella",
+    "slug": "sir-regent-handcrafted-chestnut",
+    "category": "luxury",
+    "brand": "RoyalCanopy",
+    "color": "British Racing Green",
+    "size": "Large",
+    "material": "Hand-bent Chestnut Wood, Italian Twill Canopy",
+    "windproofRating": 8,
+    "waterproofRating": 9,
+    "description": "A masterpiece of traditional craftsmanship. The shaft is carved from a single piece of chestnut wood, complemented by a luxurious solid brass collar and elegant weave canopy.",
+    "specifications": {
+      "weight": "620g",
+      "openDiameter": "115cm",
+      "closedLength": "95cm (Non-folding)",
+      "shaft": "Single-piece Chestnut Wood"
+    },
+    "warranty": "5-Year Premium Warranty",
+    "price": 180,
+    "salePrice": null,
+    "stock": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1590244921951-3ac875f5762d?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.9,
+    "reviews": [],
+    "featured": true,
+    "bestseller": false,
+    "createdAt": "2026-06-28T14:09:54.222Z"
+  },
+  "microflow-pocket-black": {
+    "id": "microflow-pocket-black",
+    "name": "MicroFlow Pocket Umbrella",
+    "slug": "microflow-pocket-umbrella",
+    "category": "compact",
+    "brand": "VortexRain",
+    "color": "Carbon Black",
+    "size": "Ultra-Compact",
+    "material": "Aluminium Frame, 210T Ripstop Pongee",
+    "windproofRating": 6,
+    "waterproofRating": 9,
+    "description": "Measuring just 18cm when closed, the MicroFlow Pocket fits easily into any handbag, glove box, or coat pocket, providing instant rain protection whenever you need it.",
+    "specifications": {
+      "weight": "220g",
+      "openDiameter": "92cm",
+      "closedLength": "18cm",
+      "shaft": "6-section Aviation Aluminium"
+    },
+    "warranty": "2-Year Standard Warranty",
+    "price": 35,
+    "salePrice": 24.99,
+    "stock": 300,
+    "images": [
+      "https://images.unsplash.com/photo-1565674484371-a90094649d30?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.3,
+    "reviews": [],
+    "featured": false,
+    "bestseller": true,
+    "createdAt": "2026-06-28T14:09:54.222Z"
+  },
+  "autoclose-executive": {
+    "id": "autoclose-executive",
+    "name": "AutoClose Executive Umbrella",
+    "slug": "autoclose-executive-umbrella",
+    "category": "automatic",
+    "brand": "DryStep",
+    "color": "Slate Grey",
+    "size": "Standard",
+    "material": "Reinforced Steel Frame, Teflon-shielded Canopy",
+    "windproofRating": 8,
+    "waterproofRating": 9,
+    "description": "Open and collapse the canopy instantly at the press of a single button. Designed with a premium rubberized handle for comfort and a firm grip in wet weather.",
+    "specifications": {
+      "weight": "380g",
+      "openDiameter": "102cm",
+      "closedLength": "28cm",
+      "shaft": "Hardened Steel"
+    },
+    "warranty": "Lifetime Warranty",
+    "price": 45,
+    "salePrice": 39.99,
+    "stock": 200,
+    "images": [
+      "https://images.unsplash.com/photo-1549417229-aa67d3263c09?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.6,
+    "reviews": [],
+    "featured": true,
+    "bestseller": false,
+    "createdAt": "2026-06-28T14:09:54.222Z"
+  },
+  "fairway-titan-68": {
+    "id": "fairway-titan-68",
+    "name": "Fairway Titan 68\" Golf Umbrella",
+    "slug": "fairway-titan-68-golf",
+    "category": "golf",
+    "brand": "VortexRain",
+    "color": "Black & White Grid",
+    "size": "Oversized",
+    "material": "Fiberglass Non-conductive Frame, Double Canopy Teflon",
+    "windproofRating": 10,
+    "waterproofRating": 10,
+    "description": "Unmatched 68-inch coverage designed for golfers and outdoor professionals. Features a lightweight, non-conductive fiberglass shaft for storm safety on the course.",
+    "specifications": {
+      "weight": "750g",
+      "openDiameter": "150cm",
+      "closedLength": "105cm (Non-folding)",
+      "shaft": "Industrial Fiberglass"
+    },
+    "warranty": "Lifetime Warranty",
+    "price": 85,
+    "salePrice": 74.99,
+    "stock": 80,
+    "images": [
+      "https://images.unsplash.com/photo-1530587191325-3db32d826c18?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.7,
+    "reviews": [],
+    "featured": false,
+    "bestseller": true,
+    "createdAt": "2026-06-28T14:09:54.222Z"
+  },
+  "clairvoyant-clear-dome": {
+    "id": "clairvoyant-clear-dome",
+    "name": "Clairvoyant Panoramic Clear Dome",
+    "slug": "clairvoyant-panoramic-clear-dome",
+    "category": "transparent",
+    "brand": "RoyalCanopy",
+    "color": "Crystal Clear",
+    "size": "Standard Dome",
+    "material": "Premium TPU Film, Fiberglass Ribs",
+    "windproofRating": 7,
+    "waterproofRating": 10,
+    "description": "Stay completely protected and see the world around you with our deep-dome transparent umbrella. Perfect for weddings, photography, and stylish city strolls.",
+    "specifications": {
+      "weight": "340g",
+      "openDiameter": "98cm",
+      "closedLength": "88cm (Non-folding)",
+      "shaft": "Polished Chrome"
+    },
+    "warranty": "1-Year Warranty",
+    "price": 29.99,
+    "salePrice": null,
+    "stock": 120,
+    "images": [
+      "https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.5,
+    "reviews": [],
+    "featured": true,
+    "bestseller": true,
+    "createdAt": "2026-06-28T14:09:54.222Z"
+  },
+  "solara-tilt-patio-9": {
+    "id": "solara-tilt-patio-9",
+    "name": "Solara 9ft Sun & Rain Patio Umbrella",
+    "slug": "solara-tilt-patio-9ft",
+    "category": "patio",
+    "brand": "Outdoorsy",
+    "color": "Desert Sand",
+    "size": "9ft Canopy",
+    "material": "Rust-free Powder Coated Aluminium, Fade-resistant Polyester",
+    "windproofRating": 8,
+    "waterproofRating": 9,
+    "description": "Transform your backyard with our heavy-duty tilt patio umbrella. Waterproof coating prevents water accumulation, while the UV-shield block protects from sunlight.",
+    "specifications": {
+      "weight": "4800g",
+      "openDiameter": "274cm",
+      "closedLength": "150cm (Detachable pole)",
+      "shaft": "Powder-coated Aluminium"
+    },
+    "warranty": "3-Year Fabric Warranty",
+    "price": 150,
+    "salePrice": 129.99,
+    "stock": 45,
+    "images": [
+      "https://images.unsplash.com/photo-1571244856002-39c2794cc7d4?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.4,
+    "reviews": [],
+    "featured": false,
+    "bestseller": false,
+    "createdAt": "2026-06-28T14:09:54.222Z"
+  },
+  "rainshield-poncho-elite": {
+    "id": "rainshield-poncho-elite",
+    "name": "RainShield Tech Raincoat Elite",
+    "slug": "rainshield-tech-raincoat-elite",
+    "category": "raincoats",
+    "brand": "DryStep",
+    "color": "Matte Yellow",
+    "size": "Unisex Medium/Large",
+    "material": "3-Layer Waterproof Breathable Nylon",
+    "windproofRating": 10,
+    "waterproofRating": 10,
+    "description": "An advanced waterproof coat designed with welded seams, waterproof zippers, and an adjustable peaked hood. Completely windproof and highly breathable.",
+    "specifications": {
+      "weight": "520g",
+      "waterproofIndex": "15,000mm hydrostatic head",
+      "breathability": "10,000g/m²/24h"
+    },
+    "warranty": "3-Year Warranty",
+    "price": 110,
+    "salePrice": 89.99,
+    "stock": 75,
+    "images": [
+      "https://images.unsplash.com/photo-1548883354-7622d03aca27?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.9,
+    "reviews": [],
+    "featured": true,
+    "bestseller": true,
+    "createdAt": "2026-06-28T14:09:54.222Z"
+  }
+}

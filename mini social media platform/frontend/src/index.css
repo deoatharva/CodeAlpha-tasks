@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 260 25% 4%; /* Deep Obsidian Slate #0B0A0F */
+    --foreground: 220 15% 96%;
+    --card: 260 25% 6.5%; /* Slate/Violet card #13111C */
+    --border: 260 15% 14%;
+    --primary: 262.1 83.3% 57.8%; /* Electric Purple */
+    --primary-hover: 262.1 83.3% 47.8%;
+    --accent: 326.7 90% 60%; /* Aurora Pink */
+    --muted: 240 4% 65%;
+    --radius: 20px;
+  }
+
+  body {
+    @apply bg-background text-foreground transition-colors duration-300 antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer utilities {
+  /* Frosted Glass Console Panel */
+  .glass-panel {
+    @apply bg-[#13111c]/60 backdrop-blur-lg border border-white/5 shadow-2xl;
+  }
+
+  /* Glass Badge Overlay */
+  .glass-badge {
+    @apply bg-black/40 backdrop-blur-md border border-white/10 text-white;
+  }
+
+  /* Aurora Gradient Text */
+  .aurora-text {
+    @apply bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent;
+  }
+
+  /* Aurora Gradient Button */
+  .aurora-btn {
+    @apply bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 hover:opacity-95 text-white transition-opacity;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* Beautiful modern scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}

@@ -1,0 +1,33 @@
+{
+  "ord_5PRLW4M": {
+    "id": "ord_5PRLW4M",
+    "orderId": "ord_5PRLW4M",
+    "userId": "usr_d29cugnqvkm",
+    "items": [
+      {
+        "productId": "stormguard-navy",
+        "name": "StormGuard Windproof Classic",
+        "price": 49.99,
+        "quantity": 3,
+        "image": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=800&q=80"
+      }
+    ],
+    "shippingAddress": {
+      "street": "A2/904 Sheth Midori Hanuman Tekdi Ashok Van 400066",
+      "city": "MUMBAI",
+      "state": "Maharashtra",
+      "zip": "400066",
+      "country": "India"
+    },
+    "subtotal": 149.97,
+    "discountAmount": 0,
+    "couponCode": null,
+    "shippingCost": 0,
+    "tax": 22.4955,
+    "total": 172.4655,
+    "paymentMethod": "cod",
+    "paymentStatus": "pending",
+    "orderStatus": "pending",
+    "createdAt": "2026-07-10T10:07:27.911Z"
+  }
+}

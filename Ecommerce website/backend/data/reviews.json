@@ -1,0 +1,24 @@
+{
+  "rev_1": {
+    "id": "rev_1",
+    "reviewId": "rev_1",
+    "productId": "stormguard-navy",
+    "userId": "customer_demo_uid",
+    "userName": "Jane Raindancer",
+    "rating": 5,
+    "comment": "This windproof umbrella survived a storm in Seattle with zero issues! Absolutely worth the premium price.",
+    "createdAt": "2026-06-28T14:09:54.370Z",
+    "approved": true
+  },
+  "rev_2": {
+    "id": "rev_2",
+    "reviewId": "rev_2",
+    "productId": "stormguard-navy",
+    "userId": "customer_demo_uid",
+    "userName": "Jane Raindancer",
+    "rating": 4,
+    "comment": "Very solid handle grip, though it is slightly heavier than my old basic one.",
+    "createdAt": "2026-06-28T14:09:54.370Z",
+    "approved": true
+  }
+}

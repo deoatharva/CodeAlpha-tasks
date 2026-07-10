@@ -1,0 +1,60 @@
+{
+  "admin_demo_uid": {
+    "id": "admin_demo_uid",
+    "uid": "admin_demo_uid",
+    "fullName": "UmbrellaHub Admin",
+    "email": "admin@umbrellahub.com",
+    "phone": "+18005550199",
+    "role": "admin",
+    "addresses": [],
+    "wishlist": [],
+    "createdAt": "2026-06-28T14:09:54.368Z",
+    "passwordHash": "$2a$10$TuMJN30MJT2YiRS1fzXBA.jf7gCBEO4eKJKTyesiCG7lYvmsJ3NFu"
+  },
+  "customer_demo_uid": {
+    "id": "customer_demo_uid",
+    "uid": "customer_demo_uid",
+    "fullName": "Jane Raindancer",
+    "email": "customer@umbrellahub.com",
+    "phone": "+18005550122",
+    "role": "customer",
+    "addresses": [
+      {
+        "id": "addr_1",
+        "street": "456 Drizzle Lane",
+        "city": "Seattle",
+        "state": "WA",
+        "zip": "98101",
+        "country": "United States",
+        "isDefault": true
+      }
+    ],
+    "wishlist": [
+      "stormguard-navy"
+    ],
+    "createdAt": "2026-06-28T14:09:54.368Z",
+    "passwordHash": "$2a$10$SfXhRjwuhwe968jRG0oHt.zDNf31E0.fgM3JNH1agJD7VN231UVEm"
+  },
+  "usr_d29cugnqvkm": {
+    "id": "usr_d29cugnqvkm",
+    "uid": "usr_d29cugnqvkm",
+    "fullName": "Aditya Sawant",
+    "email": "adityasawant8516@gmail.com",
+    "phone": "8169966074",
+    "role": "customer",
+    "addresses": [
+      {
+        "id": "addr_ikd0zr5",
+        "street": "A2/904 Sheth Midori Hanuman Tekdi Ashok Van 400066",
+        "city": "MUMBAI",
+        "state": "Maharashtra",
+        "zip": "400066",
+        "country": "India",
+        "isDefault": true
+      }
+    ],
+    "wishlist": [],
+    "createdAt": "2026-07-10T10:06:58.122Z",
+    "passwordHash": "$2a$10$bE4HkGaEmLjyKhVIw7FjHulCXNSdxnFTy8UdRtCZ3vfzIGZndLU3q"
+  }
+}
